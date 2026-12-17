@@ -1,6 +1,4 @@
-# 👨‍💻 Hi, I'm Mohammad
-
-# Hi, I'm Mohammad Hoori 👋
+# Hi, I'm Mohammad Hoori
 
 ### Software Development Student | Backend Development | Automation & Process Optimization
 
