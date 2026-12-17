@@ -114,4 +114,10 @@ My goal is to combine software development and intelligent automation to create 
 
 ---
 
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Hoori-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-hoori-886b9818b/)
+
+---
+
 ⭐ Thank you for visiting my GitHub profile!
