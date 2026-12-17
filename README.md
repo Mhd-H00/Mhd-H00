@@ -106,7 +106,7 @@ I am interested in opportunities within:
 - Backend Development
 - Software Engineering
 - Automation Development
-- Business Process Optimization
+- Process Optimization
 - System Integration
 - Digital Transformation
 
