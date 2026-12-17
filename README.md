@@ -1,19 +1,20 @@
 # 👨‍💻 Hi, I'm Mohammad
 
-### Backend Developer | Software Development Student
+### Software Development Student | Backend Development | Automation & Process Optimization
 
-Welcome to my GitHub profile! I enjoy building backend
-applications, REST APIs, database-driven systems and
-reliable software solutions.
+Welcome to my GitHub profile!
+
+I'm passionate about backend development, automation and process optimization. I enjoy developing reliable software solutions that simplify complex workflows, reduce manual tasks and improve operational efficiency.
 
 ---
 
 ## 🚀 About Me
 
 - 🌍 Based in Norway
-- 💻 Focused on backend development
-- 🌱 Continuously improving my programming skills
-- 🎯 Interested in software architecture and REST APIs
+- 💻 Focused on backend development and automation
+- ⚙️ Interested in optimizing existing automated processes
+- 🌱 Continuously improving my technical skills
+- 🎯 Interested in software architecture and system integration
 - 🤝 Open to junior developer opportunities
 
 ---
@@ -38,6 +39,34 @@ reliable software solutions.
 - xUnit and Moq
 - Unit Testing
 - Git and GitHub
+
+---
+
+## ⚙️ Automation & Process Optimization
+
+I'm particularly interested in how software and automation can improve business processes, reduce repetitive tasks and increase productivity.
+
+### Areas of Interest
+
+- Business Process Automation (BPA)
+- Workflow Automation
+- Optimization of Existing Automated Processes
+- System Integration and APIs
+- Data Processing and Automation
+- AI-Powered Automation
+- Robotic Process Automation (RPA)
+- Automated Software Testing
+- CI/CD and DevOps
+
+### Currently Exploring
+
+- n8n
+- Microsoft Power Automate
+- GitHub Actions
+- Docker
+- AI Agents
+- Python Automation
+- Business Process Modelling
 
 ---
 
@@ -72,9 +101,16 @@ reliable software solutions.
 
 ## 💼 Open to Opportunities
 
-I am interested in opportunities where I can apply
-my programming skills, contribute to meaningful
-software projects and grow as a backend developer.
+I am interested in opportunities within:
+
+- Backend Development
+- Software Engineering
+- Automation Development
+- Business Process Optimization
+- System Integration
+- Digital Transformation
+
+My goal is to combine software development and intelligent automation to create efficient, reliable and scalable solutions that deliver real business value.
 
 ---
 
