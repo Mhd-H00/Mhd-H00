@@ -1,12 +1,21 @@
 # 👨‍💻 Hi, I'm Mohammad
 
+# Hi, I'm Mohammad Hoori 👋
+
 ### Software Development Student | Backend Development | Automation & Process Optimization
 
-Welcome to my GitHub profile!
+I am a software development student with 13 years of professional experience in the education sector and a bachelor's degree in English Literature.
 
-I'm passionate about backend development, automation and process optimization. I enjoy developing reliable software solutions that simplify complex workflows, reduce manual tasks and improve operational efficiency.
+Throughout my career, I have worked in various advisory roles, gaining a broad understanding of organizational processes, student information systems, user needs, and administrative process improvement.
+
+I am now combining my professional experience, academic background, and technical skills to develop practical, reliable, and efficient software solutions.
+
+My goal is to bridge the gap between organizational needs and technology, with a particular focus on automation, digitalization, and process optimization.
+
 
 ---
+
+
 
 ## 🚀 About Me
 
