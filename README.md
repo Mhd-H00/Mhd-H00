@@ -58,7 +58,7 @@ I'm particularly interested in how software and automation can improve business 
 - Automated Software Testing
 - CI/CD and DevOps
 
-### Currently Exploring
+### Technologies I Want to Explore
 
 - n8n
 - Microsoft Power Automate
